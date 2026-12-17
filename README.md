@@ -1,6 +1,6 @@
 # ArCo Estudio — Diseño Web y Comunicación
 
-Landing page oficial de **ArCo Estudio** (*Argentina & Colombia*), enfocada en soluciones web claras, rápidas y orientadas a generar consultas reales para PyMEs, comercios locales y profesionales independientes.
+Landing page oficial de **ArCo Estudio**, enfocada en soluciones web claras, rápidas y orientadas a generar consultas reales para PyMEs, comercios locales y profesionales independientes.
 
 ## Tecnologías
 - HTML5 semántico
