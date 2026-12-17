@@ -1,0 +1,9 @@
+# Documentos internos de estrategia (no publicar en repositorio público)
+PLAN_MAESTRO_PROYECTO.md
+
+# Archivos del sistema y editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.log
