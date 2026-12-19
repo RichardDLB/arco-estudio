@@ -1286,6 +1286,13 @@ a.contact-card:hover {
   font-size: 14px;
 }
 
+.footer-contact-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
 .footer-wa {
   display: inline-block;
   font-family: var(--font-heading);
@@ -1296,6 +1303,17 @@ a.contact-card:hover {
 
 .footer-wa:hover {
   color: #ffffff;
+}
+
+.footer-email {
+  display: inline-block;
+  font-size: 14px;
+  color: rgba(250, 250, 248, 0.88);
+}
+
+.footer-email:hover {
+  color: #ffffff;
+  text-decoration: underline;
 }
 
 .footer-bottom {
