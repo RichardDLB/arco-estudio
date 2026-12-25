@@ -2,6 +2,10 @@
 
 Registro de cambios y mejoras publicadas en la web oficial (`https://arcoestudioweb.com`).
 
+## [2026-12-25] — Retiro temporal del enlace de Instagram
+- Retirado temporalmente el enlace a Instagram (`@arco.estudioweb`) de `Schema.org JSON-LD` (`sameAs`), la sección `#cotizar`, el pie de página (`footer`) y `README.md` hasta habilitar la nueva cuenta oficial.
+- Se mantienen activos los canales oficiales: **LinkedIn**, **Facebook**, **WhatsApp Business**, **Email** y **Google Business Profile**.
+
 ## [2026-12-22] — SEO local, favicons multi-resolución y unificación de horarios (`8f95e1b`)
 - Unificación del nombre oficial **`ArCo Estudio Web`** en `<title>`, `og:title`, `description`, `keywords` y pie de página.
 - Incorporación de favicons PNG (`48×48`, `192×192` y `apple-touch-icon` `180×180`) junto a `favicon.svg` para visualización correcta en Google Search y dispositivos móviles.
