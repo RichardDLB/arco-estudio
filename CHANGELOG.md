@@ -2,7 +2,11 @@
 
 Registro de cambios y mejoras publicadas en la web oficial (`https://arcoestudioweb.com`).
 
-## [2026-12-25] — Retiro temporal del enlace de Instagram
+## [2026-12-26] — Restauración del enlace oficial de Instagram
+- Confirmado vía auditoría pública que `@arco.estudioweb` (`https://www.instagram.com/arco.estudioweb/`) continúa activa, pública y operativa (`HTTP 200`, 8 seguidores, 2 publicaciones).
+- Restaurado el enlace oficial en `Schema.org JSON-LD` (`sameAs`), `#cotizar`, `footer` y `README.md`.
+
+## [2026-12-25] — Retiro temporal del enlace de Instagram (`96e59be`)
 - Retirado temporalmente el enlace a Instagram (`@arco.estudioweb`) de `Schema.org JSON-LD` (`sameAs`), la sección `#cotizar`, el pie de página (`footer`) y `README.md` hasta habilitar la nueva cuenta oficial.
 - Se mantienen activos los canales oficiales: **LinkedIn**, **Facebook**, **WhatsApp Business**, **Email** y **Google Business Profile**.
 
